@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 70%;
+    min-width: 760px;
+    margin: 0 auto;
+    padding: 28px 0;
+    background: #dcdcdc;
+    color: #555;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+header {
+    padding: 44px 24px;
+    background: #555;
+    color: #f3f3f3;
+    border-radius: 8px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+nav {
+    margin: 8px 0;
+    background: #555;
+    border-radius: 8px;
+    text-align: center;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: inline-block;
+    padding: 11px 21px;
+    color: #f4f4f4;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+    background: #3f3f3f;
+}
+
+main {
+    padding: 34px 44px 36px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+h2 {
+    margin: 0 0 28px;
+    color: #555;
+    font-size: 1.55rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 22px 20px;
+}
+
+caption {
+    position: absolute;
+    left: -9999px;
+}
+
+td {
+    width: 25%;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    max-width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 4px 4px 4px #777;
+}
+
+/* Classe adicionada por JavaScript no mouseover: sombra vermelha envolvendo a imagem */
+.destaque {
+    box-shadow: 0 0 0 4px #e02424, 0 0 20px 8px rgba(224, 36, 36, 0.75);
+}
+
+footer {
+    margin-top: 8px;
+    padding: 12px 24px;
+    background: #555;
+    color: #fff;
+    border-radius: 8px;
+    text-align: center;
+}
+
+address {
+    font-style: italic;
+}
+
+@media (max-width: 900px) {
+    body {
+        width: 94%;
+        min-width: 0;
+    }
+
+    main {
+        padding: 26px 18px;
+    }
+
+    table {
+        border-spacing: 10px 14px;
+    }
+
+    img {
+        height: 120px;
+    }
+}

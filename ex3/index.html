@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exercicio 3 do Trabalho 8: galeria da Clinica ABC Health com sombra vermelha aplicada por JavaScript.">
+    <meta name="keywords" content="clinica, galeria, estrutura, instalacoes, ABC Health">
+    <meta name="author" content="Clinica ABC Health">
+    <title>Exercicio 3 - Galeria com efeito JavaScript</title>
+    <link rel="stylesheet" href="css/galeria.css">
+</head>
+<body>
+    <header>
+        <h1>Clinica ABC Health</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../">Voltar ao indice</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Nossa Estrutura</h2>
+
+            <table>
+                <caption>Imagens das instalacoes da Clinica ABC Health</caption>
+                <tbody>
+                    <tr>
+                        <td><img src="imagens/img1.jpg" alt="Corredor iluminado da clinica" width="200" height="150"></td>
+                        <td><img src="imagens/img2.jpg" alt="Sala de atendimento com balcao claro" width="200" height="150"></td>
+                        <td><img src="imagens/img3.jpg" alt="Corredor interno com sala de espera" width="200" height="150"></td>
+                        <td><img src="imagens/img4.jpg" alt="Profissional de saude segurando prancheta" width="200" height="150"></td>
+                    </tr>
+                    <tr>
+                        <td><img src="imagens/img5.jpg" alt="Sala cirurgica equipada" width="200" height="150"></td>
+                        <td><img src="imagens/img6.jpg" alt="Ambiente hospitalar com iluminacao azul" width="200" height="150"></td>
+                        <td><img src="imagens/img7.jpg" alt="Quarto de atendimento com janela" width="200" height="150"></td>
+                        <td><img src="imagens/img8.jpg" alt="Medico segurando estetoscopio" width="200" height="150"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <address>Av. Joao Naves de Avila, Santa Monica, Uberlandia</address>
+    </footer>
+
+    <script>
+        // Seleciona todas as imagens da galeria
+        const imagens = document.querySelectorAll("main img");
+
+        // Para cada imagem, registra os eventos de mouse
+        imagens.forEach(function (imagem) {
+            // Ao passar o ponteiro do mouse sobre a imagem, adiciona a sombra vermelha
+            imagem.addEventListener("mouseover", function () {
+                imagem.classList.add("destaque");
+            });
+
+            // Ao afastar o ponteiro do mouse, remove a sombra vermelha
+            imagem.addEventListener("mouseout", function () {
+                imagem.classList.remove("destaque");
+            });
+        });
+    </script>
+</body>
+</html>

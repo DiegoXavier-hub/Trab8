@@ -1,0 +1,117 @@
+body {
+    width: 60%;
+    margin: 0 auto;
+    padding: 2% 0;
+    background: #ddd;
+    color: #444;
+    font-family: Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 8px 14px;
+    background: #8c4c08;
+    color: #fff;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link:hover,
+.back-link:focus {
+    background: #6b3a06;
+    color: #fff;
+}
+
+main {
+    padding: 34px 42px;
+    background: #fff;
+}
+
+.profile-header {
+    text-align: center;
+}
+
+.profile-header img {
+    border: 4px solid #d8c5ad;
+    border-radius: 50%;
+}
+
+h1,
+h2 {
+    color: rgb(140, 76, 8);
+}
+
+h1 {
+    margin-top: 12px;
+}
+
+/* Os subtitulos sao clicaveis; user-select evita selecao de texto no duplo clique */
+h2 {
+    cursor: pointer;
+    user-select: none;
+}
+
+section {
+    margin-top: 0;
+    padding-bottom: 5px;
+    border-top: solid 1px gray;
+}
+
+section h2 + .conteudo p:first-child {
+    text-indent: 2rem;
+}
+
+/* Classe adicionada/removida por JavaScript para ocultar o conteudo seguinte ao subtitulo */
+.oculto {
+    display: none;
+}
+
+#experiencia li {
+    font-weight: bold;
+}
+
+a:link {
+    color: #7d4307;
+}
+
+a:visited {
+    color: #565b83;
+}
+
+a:hover,
+a:focus {
+    color: #fff;
+    background: rgb(140, 76, 8);
+    text-decoration: none;
+}
+
+a:active {
+    color: #000;
+    background: #e8c27a;
+}
+
+address {
+    font-style: normal;
+}
+
+address p {
+    margin: 10px 0;
+}
+
+address img {
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+@media (max-width: 760px) {
+    body {
+        width: 92%;
+    }
+
+    main {
+        padding: 24px;
+    }
+}

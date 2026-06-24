@@ -1,0 +1,252 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 90%;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 24px 0 40px;
+    background-color: #eef1f4;
+    color: #20303c;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.55;
+}
+
+a {
+    color: #1d5a73;
+}
+
+/* Cabecalho das paginas internas */
+.page-header {
+    padding: 22px 26px;
+    background-color: #163b4f;
+    color: #ffffff;
+    border-radius: 8px;
+}
+
+.page-header h1 {
+    margin: 0 0 4px;
+    font-size: 1.7rem;
+}
+
+.page-header p {
+    margin: 0;
+    color: #cfe0e7;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 8px 14px;
+    background-color: #ffffff;
+    color: #163b4f;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-link:hover,
+.back-link:focus {
+    background-color: #d8b15a;
+    color: #163b4f;
+}
+
+/* Painel de conteudo */
+.panel {
+    margin-top: 18px;
+    padding: 24px 26px;
+    background-color: #ffffff;
+    border: 1px solid #d3dde2;
+    border-radius: 8px;
+}
+
+.panel h2 {
+    margin-top: 0;
+    color: #163b4f;
+}
+
+/* Formularios */
+.field {
+    margin-bottom: 14px;
+}
+
+label {
+    font-weight: 700;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+select {
+    width: 100%;
+    max-width: 320px;
+    min-height: 40px;
+    margin-top: 6px;
+    padding: 8px 10px;
+    background-color: #ffffff;
+    color: #20303c;
+    border: 1px solid #aebcc4;
+    border-radius: 6px;
+    font: inherit;
+}
+
+input:focus,
+select:focus {
+    border-color: #1d5a73;
+    outline: 3px solid rgba(29, 90, 115, 0.18);
+}
+
+button {
+    min-height: 40px;
+    padding: 9px 18px;
+    background-color: #163b4f;
+    color: #ffffff;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+}
+
+button:hover,
+button:focus {
+    background-color: #1d5a73;
+}
+
+/* Saida de texto (ex2) */
+.saida {
+    margin-top: 16px;
+    padding: 12px 16px;
+    background-color: #e7f1f4;
+    color: #163b4f;
+    border-left: 5px solid #1d5a73;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+/* Mensagens de erro de validacao (ex4) */
+.erro {
+    display: block;
+    min-height: 18px;
+    margin-top: 5px;
+    color: #b3261e;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/* ------- Exercicio 1: lista ordenada dinamica ------- */
+.linha-form label {
+    margin-right: 6px;
+}
+
+.linha-form input[type="text"] {
+    width: 220px;
+    margin-top: 0;
+    vertical-align: middle;
+}
+
+.linha-form button {
+    vertical-align: middle;
+}
+
+ol.interesses {
+    width: 100%;
+    max-width: 360px;
+    margin: 22px 0 0;
+    padding-left: 34px;
+}
+
+ol.interesses li {
+    margin: 8px 0;
+    padding: 9px 14px;
+    background-color: #cfe0ea;
+    color: #163b4f;
+    border: 1px solid #9fbccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+ol.interesses li:hover,
+ol.interesses li:focus {
+    background-color: #b6d0de;
+}
+
+.dica {
+    margin-top: 8px;
+    color: #5d6c75;
+    font-size: 0.9rem;
+}
+
+/* ------- Portal (index do trabalho) ------- */
+.portal-header {
+    padding: 40px 30px;
+    background-color: #163b4f;
+    color: #ffffff;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.portal-header h1 {
+    margin: 0 0 8px;
+    font-size: 2.2rem;
+}
+
+.portal-header p {
+    margin: 0;
+    color: #cfe0e7;
+}
+
+.cards {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0;
+}
+
+.card {
+    display: inline-block;
+    width: 270px;
+    margin: 10px;
+    padding: 22px;
+    vertical-align: top;
+    background-color: #ffffff;
+    border: 1px solid #d3dde2;
+    border-top: 6px solid #1d5a73;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 1rem;
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+    color: #163b4f;
+}
+
+.card p {
+    color: #4f5e67;
+    min-height: 66px;
+}
+
+.card a {
+    display: inline-block;
+    padding: 9px 16px;
+    background-color: #163b4f;
+    color: #ffffff;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.card a:hover,
+.card a:focus {
+    background-color: #1d5a73;
+}
+
+.site-footer {
+    margin-top: 24px;
+    padding: 16px;
+    color: #5d6c75;
+    text-align: center;
+    font-size: 0.9rem;
+}

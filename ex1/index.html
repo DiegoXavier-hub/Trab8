@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exercicio 1 do Trabalho 8: lista ordenada dinamica com insercao e remocao de itens via JavaScript.">
+    <title>Exercicio 1 - Lista de Interesses</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Exercicio 1</h1>
+        <p>Lista ordenada dinamica de interesses</p>
+        <a class="back-link" href="../">Voltar ao indice</a>
+    </header>
+
+    <main class="panel">
+        <h2>Meus interesses</h2>
+
+        <form id="form-interesse" class="linha-form">
+            <label for="interesse">Interesse:</label>
+            <input type="text" id="interesse" name="interesse" autocomplete="off">
+            <button type="submit">Adicionar</button>
+        </form>
+
+        <ol class="interesses" id="lista"></ol>
+        <p class="dica">Clique sobre um item da lista para remove-lo.</p>
+    </main>
+
+    <script>
+        // Seleciona o formulario, o campo de texto e a lista ordenada
+        const formInteresse = document.querySelector("#form-interesse");
+        const campoInteresse = document.querySelector("#interesse");
+        const lista = document.querySelector("#lista");
+
+        // Cria e adiciona um novo item (<li>) na lista ordenada
+        function adicionarItem(texto) {
+            const item = document.createElement("li");   // cria o elemento <li>
+            item.textContent = texto;                     // define o texto do item
+            item.title = "Clique para remover";           // dica exibida ao passar o mouse
+
+            // Ao clicar no item, ele e removido da lista (remocao)
+            item.addEventListener("click", function () {
+                lista.removeChild(item);
+            });
+
+            lista.appendChild(item);                      // insere o item no final da lista
+        }
+
+        // Trata o envio do formulario (clique em Adicionar ou tecla Enter)
+        formInteresse.addEventListener("submit", function (evento) {
+            evento.preventDefault();                      // evita o recarregamento da pagina
+            const texto = campoInteresse.value.trim();    // le o texto digitado sem espacos extras
+
+            if (texto === "") {                           // ignora entradas vazias
+                return;
+            }
+
+            adicionarItem(texto);                         // adiciona o interesse informado
+            campoInteresse.value = "";                    // limpa o campo de texto
+            campoInteresse.focus();                       // devolve o foco ao campo
+        });
+
+        // Itens iniciais de exemplo, demonstrando a lista em funcionamento
+        ["Shows", "Filmes", "Esportes"].forEach(adicionarItem);
+    </script>
+</body>
+</html>

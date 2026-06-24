@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exercicio 2 do Trabalho 8: campo select de estados que mostra a sigla selecionada usando o evento change.">
+    <title>Exercicio 2 - Selecao de Estado</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Selecione uma opcao:</h1>
+        <p>Campo select com o evento change</p>
+        <a class="back-link" href="../">Voltar ao indice</a>
+    </header>
+
+    <main class="panel">
+        <h2>Estado</h2>
+
+        <div class="field">
+            <label for="estado">Estado:</label>
+            <select id="estado" name="estado">
+                <option value="SP">Sao Paulo</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="BA">Bahia</option>
+                <option value="RS">Rio Grande do Sul</option>
+                <option value="PR">Parana</option>
+                <option value="GO">Goias</option>
+                <option value="PE">Pernambuco</option>
+            </select>
+        </div>
+
+        <p class="saida" id="saida" aria-live="polite"></p>
+    </main>
+
+    <script>
+        // Seleciona o campo select e o paragrafo de saida
+        const campoEstado = document.querySelector("#estado");
+        const saida = document.querySelector("#saida");
+
+        // Mostra a sigla do estado selecionado dentro do paragrafo
+        function mostrarEstado() {
+            saida.textContent = "Voce selecionou: " + campoEstado.value;
+        }
+
+        // O evento change dispara o codigo toda vez que a opcao for alterada
+        campoEstado.addEventListener("change", mostrarEstado);
+
+        // Exibe a opcao selecionada inicialmente, ao carregar a pagina
+        mostrarEstado();
+    </script>
+</body>
+</html>

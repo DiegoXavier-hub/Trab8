@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exercicio 4 do Trabalho 8: formulario de cadastro com validacao de campos obrigatorios em JavaScript.">
+    <title>Exercicio 4 - Cadastro de Usuario</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Exercicio 4</h1>
+        <p>Validacao de formulario com JavaScript</p>
+        <a class="back-link" href="../">Voltar ao indice</a>
+    </header>
+
+    <main class="panel">
+        <h2>Cadastro de Usuario</h2>
+
+        <!-- novalidate desativa a validacao nativa para que o controle fique a cargo do JavaScript -->
+        <form id="cadastro" novalidate>
+            <div class="field">
+                <label for="usuario">Usuario:</label>
+                <input type="text" id="usuario" name="usuario" autocomplete="off">
+                <span class="erro" id="erro-usuario"></span>
+            </div>
+
+            <div class="field">
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha">
+                <span class="erro" id="erro-senha"></span>
+            </div>
+
+            <div class="field">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" autocomplete="off">
+                <span class="erro" id="erro-email"></span>
+            </div>
+
+            <button type="submit">Cadastrar</button>
+            <p class="saida" id="sucesso" hidden>Cadastro realizado com sucesso!</p>
+        </form>
+    </main>
+
+    <script>
+        // Seleciona o formulario e a mensagem de sucesso
+        const formulario = document.querySelector("#cadastro");
+        const sucesso = document.querySelector("#sucesso");
+
+        // Verifica um campo: se estiver em branco, mostra a mensagem perto dele
+        function validarCampo(idCampo, mensagem) {
+            const campo = document.querySelector("#" + idCampo);
+            const erro = document.querySelector("#erro-" + idCampo);
+
+            if (campo.value.trim() === "") {   // campo vazio (ou so com espacos)
+                erro.textContent = mensagem;   // exibe a notificacao de obrigatoriedade
+                return false;                  // indica que o campo e invalido
+            }
+
+            erro.textContent = "";             // campo preenchido: limpa a mensagem
+            return true;                       // indica que o campo e valido
+        }
+
+        // Trata o envio do formulario
+        formulario.addEventListener("submit", function (evento) {
+            evento.preventDefault();           // impede o envio para validar via JavaScript
+            sucesso.hidden = true;             // oculta a mensagem de sucesso anterior
+
+            // Valida cada campo obrigatorio (todos sao verificados, mostrando a mensagem dos vazios)
+            const usuarioOk = validarCampo("usuario", "O usuario deve ser preenchido");
+            const senhaOk = validarCampo("senha", "A senha deve ser preenchida");
+            const emailOk = validarCampo("email", "O email deve ser preenchido");
+
+            // Se todos os campos estiverem preenchidos, conclui o cadastro
+            if (usuarioOk && senhaOk && emailOk) {
+                sucesso.hidden = false;        // mostra a confirmacao
+                formulario.reset();            // limpa os campos do formulario
+            }
+        });
+    </script>
+</body>
+</html>
