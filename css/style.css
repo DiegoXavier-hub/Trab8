@@ -13,10 +13,6 @@ body {
     line-height: 1.55;
 }
 
-a {
-    color: #1d5a73;
-}
-
 /* Cabecalho das paginas internas */
 .page-header {
     padding: 22px 26px;
@@ -32,6 +28,7 @@ a {
 
 .page-header p {
     margin: 0;
+    background-color: #163b4f;
     color: #cfe0e7;
 }
 
@@ -57,12 +54,14 @@ a {
     margin-top: 18px;
     padding: 24px 26px;
     background-color: #ffffff;
+    color: #20303c;
     border: 1px solid #d3dde2;
     border-radius: 8px;
 }
 
 .panel h2 {
     margin-top: 0;
+    background-color: #ffffff;
     color: #163b4f;
 }
 
@@ -112,6 +111,7 @@ button {
 button:hover,
 button:focus {
     background-color: #1d5a73;
+    color: #ffffff;
 }
 
 /* Saida de texto (ex2) */
@@ -130,6 +130,7 @@ button:focus {
     display: block;
     min-height: 18px;
     margin-top: 5px;
+    background-color: #ffffff;
     color: #b3261e;
     font-size: 0.9rem;
     font-weight: 700;
@@ -170,10 +171,12 @@ ol.interesses li {
 ol.interesses li:hover,
 ol.interesses li:focus {
     background-color: #b6d0de;
+    color: #163b4f;
 }
 
 .dica {
     margin-top: 8px;
+    background-color: #ffffff;
     color: #5d6c75;
     font-size: 0.9rem;
 }
@@ -194,6 +197,7 @@ ol.interesses li:focus {
 
 .portal-header p {
     margin: 0;
+    background-color: #163b4f;
     color: #cfe0e7;
 }
 
@@ -210,8 +214,11 @@ ol.interesses li:focus {
     padding: 22px;
     vertical-align: top;
     background-color: #ffffff;
-    border: 1px solid #d3dde2;
+    color: #20303c;
     border-top: 6px solid #1d5a73;
+    border-right: 1px solid #d3dde2;
+    border-bottom: 1px solid #d3dde2;
+    border-left: 1px solid #d3dde2;
     border-radius: 8px;
     text-align: left;
     font-size: 1rem;
@@ -219,13 +226,15 @@ ol.interesses li:focus {
 
 .card h2 {
     margin-top: 0;
-    font-size: 1.2rem;
+    background-color: #ffffff;
     color: #163b4f;
+    font-size: 1.2rem;
 }
 
 .card p {
-    color: #4f5e67;
     min-height: 66px;
+    background-color: #ffffff;
+    color: #4f5e67;
 }
 
 .card a {
@@ -241,11 +250,13 @@ ol.interesses li:focus {
 .card a:hover,
 .card a:focus {
     background-color: #1d5a73;
+    color: #ffffff;
 }
 
 .site-footer {
     margin-top: 24px;
     padding: 16px;
+    background-color: #eef1f4;
     color: #5d6c75;
     text-align: center;
     font-size: 0.9rem;

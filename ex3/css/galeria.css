@@ -3,19 +3,19 @@
 }
 
 body {
-    width: 70%;
-    min-width: 760px;
+    width: 90%;
+    max-width: 880px;
     margin: 0 auto;
     padding: 28px 0;
-    background: #dcdcdc;
-    color: #555;
+    background-color: #dcdcdc;
+    color: #555555;
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.5;
 }
 
 header {
     padding: 44px 24px;
-    background: #555;
+    background-color: #555555;
     color: #f3f3f3;
     border-radius: 8px;
     text-align: center;
@@ -28,7 +28,8 @@ header h1 {
 
 nav {
     margin: 8px 0;
-    background: #555;
+    background-color: #555555;
+    color: #f4f4f4;
     border-radius: 8px;
     text-align: center;
 }
@@ -46,31 +47,35 @@ nav li {
 nav a {
     display: inline-block;
     padding: 11px 21px;
+    background-color: #555555;
     color: #f4f4f4;
     text-decoration: none;
 }
 
 nav a:hover,
 nav a:focus {
-    background: #3f3f3f;
+    background-color: #3f3f3f;
+    color: #f4f4f4;
 }
 
 main {
     padding: 34px 44px 36px;
-    background: #fff;
+    background-color: #ffffff;
+    color: #555555;
     border-radius: 8px;
 }
 
 h2 {
     margin: 0 0 28px;
-    color: #555;
+    background-color: #ffffff;
+    color: #555555;
     font-size: 1.55rem;
 }
 
 table {
     width: 100%;
     border-collapse: separate;
-    border-spacing: 22px 20px;
+    border-spacing: 18px 18px;
 }
 
 caption {
@@ -89,7 +94,7 @@ img {
     height: 150px;
     object-fit: cover;
     border-radius: 5px;
-    box-shadow: 4px 4px 4px #777;
+    box-shadow: 4px 4px 4px #777777;
 }
 
 /* Classe adicionada por JavaScript no mouseover: sombra vermelha envolvendo a imagem */
@@ -100,31 +105,12 @@ img {
 footer {
     margin-top: 8px;
     padding: 12px 24px;
-    background: #555;
-    color: #fff;
+    background-color: #555555;
+    color: #ffffff;
     border-radius: 8px;
     text-align: center;
 }
 
 address {
     font-style: italic;
-}
-
-@media (max-width: 900px) {
-    body {
-        width: 94%;
-        min-width: 0;
-    }
-
-    main {
-        padding: 26px 18px;
-    }
-
-    table {
-        border-spacing: 10px 14px;
-    }
-
-    img {
-        height: 120px;
-    }
 }

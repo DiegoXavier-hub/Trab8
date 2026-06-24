@@ -1,9 +1,10 @@
 body {
-    width: 60%;
+    width: 70%;
+    max-width: 820px;
     margin: 0 auto;
     padding: 2% 0;
-    background: #ddd;
-    color: #444;
+    background-color: #dddddd;
+    color: #444444;
     font-family: Helvetica, Arial, sans-serif;
     line-height: 1.5;
 }
@@ -12,8 +13,8 @@ body {
     display: inline-block;
     margin-bottom: 10px;
     padding: 8px 14px;
-    background: #8c4c08;
-    color: #fff;
+    background-color: #8c4c08;
+    color: #ffffff;
     border-radius: 6px;
     font-weight: bold;
     text-decoration: none;
@@ -21,13 +22,14 @@ body {
 
 .back-link:hover,
 .back-link:focus {
-    background: #6b3a06;
-    color: #fff;
+    background-color: #6b3a06;
+    color: #ffffff;
 }
 
 main {
     padding: 34px 42px;
-    background: #fff;
+    background-color: #ffffff;
+    color: #444444;
 }
 
 .profile-header {
@@ -41,6 +43,7 @@ main {
 
 h1,
 h2 {
+    background-color: #ffffff;
     color: rgb(140, 76, 8);
 }
 
@@ -74,23 +77,25 @@ section h2 + .conteudo p:first-child {
 }
 
 a:link {
+    background-color: #ffffff;
     color: #7d4307;
 }
 
 a:visited {
+    background-color: #ffffff;
     color: #565b83;
 }
 
 a:hover,
 a:focus {
-    color: #fff;
-    background: rgb(140, 76, 8);
+    background-color: rgb(140, 76, 8);
+    color: #ffffff;
     text-decoration: none;
 }
 
 a:active {
-    color: #000;
-    background: #e8c27a;
+    background-color: #e8c27a;
+    color: #000000;
 }
 
 address {
@@ -104,14 +109,4 @@ address p {
 address img {
     margin-right: 8px;
     vertical-align: middle;
-}
-
-@media (max-width: 760px) {
-    body {
-        width: 92%;
-    }
-
-    main {
-        padding: 24px;
-    }
 }
